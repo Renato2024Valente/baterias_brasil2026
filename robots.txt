@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.seu-dominio.com/sitemap.xml
+Sitemap: https://bateriasbrasil.onrender.com/sitemap.xml
+
